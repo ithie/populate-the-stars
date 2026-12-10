@@ -11,6 +11,7 @@ Weihnachtsmodus (wie auf der Label-Seite): `class="xmas"` am `<html>` von `index
 | `index.html` | Promo-Seite |
 | `legal.html` | Impressum + Datenschutz, `?lang=de` · `en` · `fr` · `es` · `pt` · `pt-BR` (sonst Browsersprache) |
 | `assets/` | Icon, App-Store-Badge, `og-image.jpg` (1200 × 630, Vorschau für Social Media) |
+| `play/` | Das Spiel im Browser (`index.html`), erzeugt im Spiel-Ordner mit `npm run deploy:web` – nicht von Hand ändern |
 | `screenshots/` | Originale für die Lightbox (aus `sol/screenshots/out-iphone/en`, 6,3″, verkleinert auf 1080 × 2348), `small/` Vorschauen: `sips --resampleWidth 400 -s format jpeg -s formatOptions 82 01-solar-system.jpg --out small/01-solar-system.jpg` |
 
 ## Generierte Teile
@@ -19,4 +20,5 @@ Aus dem Spiel erzeugt, nicht von Hand ändern. Im Spiel-Ordner:
 
 ```sh
 npm run export:legal   # Rechtstexte → legal.html (legal-texts:begin/end)
+npm run deploy:web     # das Spiel im Browser → play/index.html
 ```
