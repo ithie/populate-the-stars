@@ -4,7 +4,7 @@ Statische Seite zum Spiel ([../sol](../sol)). Kein Build, keine Cookies, kein Tr
 
 Live: <https://www.populate-the-stars.com/> – Deploy per GitHub Actions bei jedem Push auf `main` ([deploy.yml](.github/workflows/deploy.yml)).
 
-Weihnachtsmodus (wie auf der Label-Seite): `class="xmas"` am `<html>` von `index.html` schaltet Schneefall, Gruß, Schneekappen auf den Screenshots und die Mütze auf dem Label-Logo ein. Nach der Saison nur die Klasse entfernen.
+Weihnachtsmodus (wie auf der Label-Seite): `class="xmas"` am `<html>` von `index.html` schaltet Schneefall, Gruß, Schneekappen auf den Screenshots und die Mütze auf dem Label-Logo ein, in `legal.html` die Mütze auf dem Label-Logo. Nach der Saison die Klasse in beiden Dateien entfernen.
 
 | Datei | Inhalt |
 | --- | --- |

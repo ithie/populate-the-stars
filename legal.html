@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="xmas">
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -145,6 +145,24 @@
                 height: auto;
                 image-rendering: pixelated;
             }
+
+            .hat {
+                display: none;
+            }
+
+            .logo-wrap {
+                position: relative;
+                display: inline-block;
+                line-height: 0;
+            }
+
+            .xmas .hat {
+                display: block;
+                position: absolute;
+                inset: 0;
+                width: 100%;
+                height: 100%;
+            }
         </style>
     </head>
     <body>
@@ -153,7 +171,24 @@
             <h1 class="small" id="title">LEGAL NOTICE</h1>
             <article class="legal" id="legal"></article>
             <div class="label">
-                <a href="https://www.ithie-softworks.de/"><img src="assets/ithie-softworks.svg" width="40" height="40" alt="" />i.thie softworks</a>
+                <a href="https://www.ithie-softworks.de/"
+                    ><span class="logo-wrap"
+                        ><img src="assets/ithie-softworks.svg" width="40" height="40" alt="" /><svg class="hat" viewBox="0 0 21 21" shape-rendering="crispEdges" aria-hidden="true">
+                            <rect x="11" y="0" width="3" height="1" fill="#d8283c" />
+                            <rect x="10" y="1" width="3" height="1" fill="#d8283c" />
+                            <rect x="13" y="1" width="1" height="1" fill="#a51d2e" />
+                            <rect x="14" y="1" width="2" height="1" fill="#d8283c" />
+                            <rect x="9" y="2" width="4" height="1" fill="#d8283c" />
+                            <rect x="13" y="2" width="1" height="1" fill="#a51d2e" />
+                            <rect x="14" y="2" width="1" height="1" fill="#d8283c" />
+                            <rect x="15" y="2" width="2" height="1" fill="#f4f6ff" />
+                            <rect x="8" y="3" width="5" height="1" fill="#d8283c" />
+                            <rect x="13" y="3" width="1" height="1" fill="#a51d2e" />
+                            <rect x="15" y="3" width="2" height="1" fill="#f4f6ff" />
+                            <rect x="7" y="4" width="7" height="1" fill="#f4f6ff" />
+                            <rect x="7" y="5" width="7" height="1" fill="#f4f6ff" /></svg></span
+                    >i.thie softworks</a
+                >
             </div>
             <div class="links"><a id="back" href="index.html">BACK</a></div>
         </main>
